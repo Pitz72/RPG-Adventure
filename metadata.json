@@ -1,0 +1,5 @@
+{
+  "name": "RPGMaker Style Graphic Adventures + RPG Logic",
+  "description": "A prototype for a retro-style RPG inspired by 80s text-based games and RPG Maker, built with React, TypeScript, Zustand, and Tailwind CSS. The game features keyboard-only controls and a canvas-based interface.",
+  "requestFramePermissions": []
+}
